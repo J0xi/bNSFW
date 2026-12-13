@@ -668,7 +668,7 @@ uptv.com
 usanetwork.com
 
 # .................................................................................................................
-# [V]
+# V
 
 veoh.com
 ver-peliculas.co
@@ -751,20 +751,3 @@ zee5.com
 ziggo.nl
 ziggogo.tv
 zillionfilm.com
-
-
-123movie
-1234movie
-movies123
-1mvovie
-fmovie
-azmovie
-flixhd
-flixhq
-gomovie
-movie4k
-movie8k
-primewire
-putlocker
-yify
-yts
