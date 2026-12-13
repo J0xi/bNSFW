@@ -72,8 +72,10 @@ bostonherald.com
 # .................................................................................................................
 # C
 
+cbs17.com
 chicagotribune.com
 chronicleonline.com
+cyprus-mail.com
 
 # .................................................................................................................
 # D
@@ -90,6 +92,7 @@ france24.com
 # G
 
 gazetteherald.co.uk
+globaltimes.cn
 
 # .................................................................................................................
 # I
@@ -97,38 +100,50 @@ gazetteherald.co.uk
 ibtimes.com
 indianexpress.com
 indiatvnews.com
+irishstar.com
+
+# .................................................................................................................
+# K
+
+kurdistan24.net
+kyivindependent.com
+kyivpost.com
+
+# .................................................................................................................
+# L
+
+latintimes.com
+
+# .................................................................................................................
+# N
+
+nbcnewyork.com
+ndtv.com
+newsday.com
+newsx.com
+nydailynews.com
+
+# .................................................................................................................
+# S
+
+salon.com
+sfgate.com
+sputnikglobe.com
+sputnikmediabank.com
 
 # .................................................................................................................
 # T
 
+thefederal.com
 thenation.com
+thestatesman.com
+trtworld.com
 
 
 rfi.fr
-ndtv.com
 expressandstar.com
-gazetteherald.co.uk
-irishstar.com
-kyivindependent.com
-nydailynews.com
-nbcnewyork.com
-kyivpost.com
-newsx.com
 telegraphindia.com
-kurdistan24.net
-thestatesman.com
-salon.com
-cyprus-mail.com
-sputnikglobe.com
-trtworld.com
-thefederal.com
-globaltimes.cn
-sputnikmediabank.com
-latintimes.com
-sfgate.com
-cbs17.com
 wvnews.com
-newsday.com
 
 
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
