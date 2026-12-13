@@ -24,6 +24,28 @@ bostonherald.com
 gazetteherald.co.uk
 irishstar.com
 kyivindependent.com
+chronicleonline.com
+nydailynews.com
+nbcnewyork.com
+kyivpost.com
+dailyrecord.co.uk
+dailycorinthian.com
+newsx.com
+telegraphindia.com
+kurdistan24.net
+thestatesman.com
+salon.com
+cyprus-mail.com
+sputnikglobe.com
+trtworld.com
+thefederal.com
+globaltimes.cn
+sputnikmediabank.com
+latintimes.com
+sfgate.com
+cbs17.com
+wvnews.com
+newsday.com
 
 TABLOIDS
 # .................................................................................................................
