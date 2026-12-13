@@ -132,6 +132,7 @@ nydailynews.com
 # .................................................................................................................
 # R
 
+revistavanityfair.es
 rfi.fr
 
 # .................................................................................................................
@@ -529,7 +530,6 @@ purseblog.com
 radaronline.com
 realityblurb.com
 realitytea.com
-revistavanityfair.es
 rihannadaily.com
 rsvplive.ie
 
