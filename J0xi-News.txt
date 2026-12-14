@@ -36,6 +36,7 @@ cordmagazine.com
 # .................................................................................................................
 # D
 
+discountmags.ca
 discountmags.com
 divamagazin.rs
 
@@ -69,11 +70,25 @@ harpersbazaararabia.com
 harpersbazaar.com.au
 harpersbazaar.com.sg
 harpersbazaar.fi
+harpersbazaar.fr
 harpersbazaar.de
 harpersbazaar.mx
 hellomagazine.com
 
 hellomagazin.rs
+
+# .................................................................................................................
+# I
+
+ibtimes.co.uk
+independent.co.uk
+indiatimes.com
+indiewire.com
+inews.co.uk
+inquirer.com
+
+insajder.net
+index.hr
 
 # .................................................................................................................
 # J
@@ -104,6 +119,11 @@ nymag.com
 # O
 
 okmagazine.com
+
+# .................................................................................................................
+# P
+
+pocketmags.com
 
 # .................................................................................................................
 # R
