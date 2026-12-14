@@ -67,8 +67,9 @@ lokimagazine.com
 # M
 
 magazinbalkan.eu
-magazin.novosti.rs
 manilatimes.net
+
+magazin.novosti.rs
 muskimagazin.rs
 
 # .................................................................................................................
