@@ -6,7 +6,7 @@
 
 # 1.   JOURNALS
 # 2.   MAGAZINES
-# 3.   NEWS
+# 3.   NEWS SITES
 # 4.   TABLOIDS
 
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
@@ -76,6 +76,7 @@ muskimagazin.rs
 # N
 
 newlinesmag.com
+nymag.com
 
 # .................................................................................................................
 # O
@@ -86,6 +87,7 @@ okmagazine.com
 # R
 
 revistavanityfair.es
+rollingstone.com
 
 # .................................................................................................................
 # S
@@ -99,13 +101,21 @@ urbanbellemag.com
 usmagazine.com
 
 # .................................................................................................................
+# V
+
+# .................................................................................................................
+# W
+
+womenshealthmag.com
+
+# .................................................................................................................
 # Z
 
 zenskimagazin.net
 zenskimagazin.rs
 
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
-# 3. NEWS
+# 3. NEWS SITES
 # .................................................................................................................
 # 123van
 
@@ -154,6 +164,7 @@ bbc.com
 belfasttelegraph.co.uk
 betabriefing.com
 bloomberg.com
+bloombergadria.com
 bluewin.ch
 bostonglobe.com
 bostonherald.com
@@ -304,25 +315,60 @@ mynewsla.com
 # .................................................................................................................
 # N
 
+nationalinterest.org
+nationalpost.com
+nationaltoday.com
+nbcchicago.com
+nbclosangeles.com
+nbcnews.com
 nbcnewyork.com
 nbcwashington.com
 ndtv.com
+neweasterneurope.eu
+newindianexpress.com
 newrepublic.com
 news-pravda.com
+news.com.au
+news.google.com
+news.sky.com
 news24online.com
+news4jax.com
 newsday.com
+newser.com
+newsmax.com
+newsmaxbalkans.com
+newsnow.co.uk
+newsnow.com
+newspicks.com
+newstatesman.com
+newsweek.com
 newsx.com
-niskevesti.rs
+newyorker.com
+nine.com.au
+npr.org
 ntd.com
 nydailynews.com
+nypost.com
 nytimes.com
 
+n1info.ba
+n1info.hr
+n1info.rs
+naslovi.net
+naslovinet.rs
+navidiku.rs
 nedeljnik.rs
+nezavisne.com
+niskevesti.rs
+nin.rs
 novinarnica.net
+novine.info
+novosti.rs
 
 # .................................................................................................................
 # O
 
+observer.com
 oregonlive.com
 outlookindia.com
 
@@ -330,8 +376,17 @@ outlookindia.com
 # P
 
 palestinechronicle.com
+pbs.org
+philstar.com
+pitchbook.com
+playmakerstats.com
+politico.com
+politico.eu
 pravdareport.com
+pressgazette.co.uk
 prishtinainsight.com
+prnewswire.com
+prospectmagazine.co.uk
 
 pravda.rs
 press.co.me
@@ -343,8 +398,14 @@ pobjeda.me
 rawstory.com
 rbth.com
 republicworld.com
+reuters.com
+rferl.org
 rfi.fr
 
+radiosrbija.org
+republika.rs
+rts.rs
+rtv.rs
 rtvpancevo.rs
 
 # .................................................................................................................
@@ -352,19 +413,31 @@ rtvpancevo.rs
 
 salon.com
 sarawaktribune.com
+scmp.com
+seenews.com
 sfgate.com
 sia.az
+smh.com.au
 sofiaglobe.com
 sott.net
 spectrumlocalnews.com
+spiegel.de
 sputnikglobe.com
 sputnikmediabank.com
 sputniknews.africa
 sputniknews.in
+standard.co.uk
+straitstimes.com
 
+sd.rs
 serbiamonthly.com
+serbiantimes.info
 slobodnadalmacija.hr
+slobodnaevropa.org
+sputnik.rs
+sputnikportal.rs
 srbijadanas.net
+srpskainfo.com
 srpskanews.com
 story.hr
 
@@ -398,39 +471,57 @@ trtworld.com
 tanjug.rs
 telegraf.rs
 
-
-
-thefamouspeople.com
-theguardian.com
-thehill.com
-thelist.com
-themoscowtimes.com
-thenationalherald.com
-thenationalnews.com
-thetimes.com
-theverge.com
-theweek.in
-thewrap.com
-time.com
-timesofisrael.com
-townandcountrymag.com
-truthout.org
-truthsocial.com
-turkiyetoday.com
-tvguide.com
-
 # .................................................................................................................
 # U
 
-usatoday.com
 ubn.news
+ukrinform.net
+united24media.com
+upi.com
+usatoday.com
+usnews.com
 
 # .................................................................................................................
 # V
 
 vanguardngr.com
+variety.com
+vice.com
+vicemedia.com
+vicenews.com
+voanews.com
 
+
+vecernji.hr
+vijesti.me
 vojvodinauzivo.rs
+
+
+vogue.co.uk
+vogue.com
+vogue.com.au
+vogue.fr
+volleybox.net
+vox.com
+voxeurop.eu
+vreme.com
+vulture.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # .................................................................................................................
 # W
@@ -744,7 +835,6 @@ svetskiradio.com
 # .................................................................................................................
 # T
 
-teenvogue.com
 the-express.com
 the-sun.com
 theblast.com
