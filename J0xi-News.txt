@@ -12,6 +12,16 @@
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # 1. JOURNALS
 # .................................................................................................................
+# J
+
+journaltimes.com
+
+# .................................................................................................................
+# M
+
+mensjournal.com
+
+# .................................................................................................................
 # N
 
 nationalsecurityjournal.org
@@ -26,6 +36,7 @@ cordmagazine.com
 # .................................................................................................................
 # D
 
+discountmags.com
 divamagazin.rs
 
 # .................................................................................................................
@@ -54,9 +65,20 @@ gloria.rs
 # .................................................................................................................
 # H
 
+harpersbazaararabia.com
+harpersbazaar.com.au
+harpersbazaar.com.sg
+harpersbazaar.fi
+harpersbazaar.de
+harpersbazaar.mx
 hellomagazine.com
 
 hellomagazin.rs
+
+# .................................................................................................................
+# J
+
+jacobin.com
 
 # .................................................................................................................
 # L
@@ -67,7 +89,7 @@ lokimagazine.com
 # M
 
 magazinbalkan.eu
-manilatimes.net
+monocle.com
 
 magazin.novosti.rs
 muskimagazin.rs
@@ -95,6 +117,12 @@ rollingstone.com
 starmagazine.com
 
 # .................................................................................................................
+# T
+
+therake.com
+townandcountrymag.com
+
+# .................................................................................................................
 # U
 
 urbanbellemag.com
@@ -102,6 +130,11 @@ usmagazine.com
 
 # .................................................................................................................
 # V
+
+vogue.co.uk
+vogue.com
+vogue.com.au
+vogue.fr
 
 # .................................................................................................................
 # W
@@ -266,6 +299,9 @@ glasjuga.rs
 # .................................................................................................................
 # H
 
+hindustantimes.com
+huffingtonpost.co.uk
+
 haberler.com
 hercegovina.info
 
@@ -279,15 +315,21 @@ indiatvnews.com
 indonesianpost.com
 irishexaminer.com
 irishstar.com
+irishtimes.com
 
 # .................................................................................................................
 # J
+
+japantimes.co.jp
+jpost.com
 
 jutarnji.hr
 
 # .................................................................................................................
 # K
 
+khaleejtimes.com
+ktla.com
 kurdistan24.net
 kyivindependent.com
 kyivpost.com
@@ -298,16 +340,23 @@ kosovo-online.com
 # .................................................................................................................
 # L
 
+latimes.com
 latintimes.com
+lemonde.fr
 livemint.com
 londonlovesbusiness.com
 
 # .................................................................................................................
 # M
 
+manchestereveningnews.co.uk
+manilatimes.net
+marketrealist.com
+marketwatch.com
 messenger-inquirer.com
 minuto30.com
 moderndiplomacy.eu
+motherjones.com
 msn.com
 mundoamerica.com
 mynewsla.com
@@ -350,6 +399,7 @@ ntd.com
 nydailynews.com
 nypost.com
 nytimes.com
+nzherald.co.nz
 
 n1info.ba
 n1info.hr
@@ -461,7 +511,9 @@ thediplomaticinsight.com
 thefederal.com
 theglobeandmail.com
 theguardian.com
+thehill.com
 thehindu.com
+thelist.com
 thenation.com
 thenewdaily.com.au
 thestatesman.com
@@ -491,37 +543,13 @@ vicemedia.com
 vicenews.com
 voanews.com
 
-
 vecernji.hr
 vijesti.me
 vojvodinauzivo.rs
-
-
-vogue.co.uk
-vogue.com
-vogue.com.au
-vogue.fr
-volleybox.net
 vox.com
 voxeurop.eu
 vreme.com
 vulture.com
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # .................................................................................................................
 # W
