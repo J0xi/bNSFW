@@ -78,19 +78,6 @@ hellomagazine.com
 hellomagazin.rs
 
 # .................................................................................................................
-# I
-
-ibtimes.co.uk
-independent.co.uk
-indiatimes.com
-indiewire.com
-inews.co.uk
-inquirer.com
-
-insajder.net
-index.hr
-
-# .................................................................................................................
 # J
 
 jacobin.com
@@ -274,11 +261,18 @@ dnevno.rs
 egyptdailynews.com
 ekathimerini.com
 elpais.com
+entrepreneur.com
 euronews.al
+euronews.com
 eunews.it
+euobserver.com
 eutoday.net
+eurasiareview.com
+europeanwesternbalkans.com
 euroweeklynews.com
 expressandstar.com
+
+euronews.rs
 
 # .................................................................................................................
 # F
@@ -328,14 +322,24 @@ hercegovina.info
 # .................................................................................................................
 # I
 
+ibtimes.co.uk
 ibtimes.com
 ibtimes.sg
+independent.co.uk
 indianexpress.com
+indiatimes.com
 indiatvnews.com
+indiewire.com
 indonesianpost.com
+inews.co.uk
+inquirer.com
 irishexaminer.com
 irishstar.com
 irishtimes.com
+
+insajder.net
+istinomer.rs
+index.hr
 
 # .................................................................................................................
 # J
