@@ -1,5 +1,5 @@
-# Title: J0xi's Social Media
-# Info: Blocks & Hides Select Social Media
+# Title: J0xi's Social
+# Info: Blocks & Hides Select Chat Sites & Social Media
 # https://github.com/J0xi/bNSFW/blob/main/J0xi-Social.txt
 # https://raw.githubusercontent.com/J0xi/bNSFW/refs/heads/main/J0xi-Social.txt
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
@@ -44,6 +44,7 @@ linkedin.com
 m.me
 messenger.com
 meta.com
+myspace.com
 
 # .................................................................................................................
 # Q
@@ -54,20 +55,25 @@ quora.com
 # R
 
 reddit.com
+reddithelp.com
+redditinc.com
+redditstatus.com
 
 # .................................................................................................................
 # S
 
 snapchat.com
+subreddits.org
 
 # .................................................................................................................
 # T
 
 tiktok.com
-truthsocial.com
+tumblr.com
 twitter.com
 
 # .................................................................................................................
 # X
 
 x.com
+
