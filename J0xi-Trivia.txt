@@ -3,12 +3,17 @@
 # https://github.com/J0xi/bNSFW/blob/main/J0xi-Trivia.txt
 # https://raw.githubusercontent.com/J0xi/bNSFW/refs/heads/main/J0xi-Trivia.txt
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+# .................................................................................................................
+# Keywords
 
-1. LISTICLES
-2. WALLPAPERS
+# celebcelebs, celebz, celebrity, celebrities, celebritiez, celebrite, celibrity
+# celebrites, celebritez, celebsurgery, richcelebs, celebriot
 
-# ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
-# [1] LISTICLES
+# fame, famous, famoso, famouspeople, famousbirthday, famousbio, fanpop, fandango 
+# factmandu, factrider, factsnippet, facts, factsbeyond
+
+# people, ppl, peep, peeps, popbytes, popsci, popsugar, popularheight
+# popularbio, popnable, popdust, popculture
 
 # .................................................................................................................
 # D
@@ -26,19 +31,18 @@ deadorkicking.com
 # C
 
 /^https?:\/\/[^\/?#]*celeb(?:rit)?[^\/?#]*(?:[\/?#]|$)/i
-celebcelebs, celebz, celebrity, celebrities, celebritiez, celebrite, celibrity
-celebrites, celebritez, celebsurgery, richcelebs, celebriot
 
 # .................................................................................................................
 # D
 
-dirtylaundry, heightwiki, xelebrity
+
+# dirtylaundry, heightwiki, xelebrity
 
 # .................................................................................................................
 # F
 
-fame, famous, famoso, famouspeople, famousbirthday, famousbio, fanpop, fandango 
-factmandu, factrider, factsnippet, facts, factsbeyond
+factinate.com
+famousbirthdays.com
 
 # .................................................................................................................
 # G
@@ -76,9 +80,6 @@ meme
 
 # .................................................................................................................
 # P
-
-people, ppl, peep, peeps, popbytes, popsci, popsugar, popularheight
-popularbio, popnable, popdust, popculture
 
 # .................................................................................................................
 # Q
