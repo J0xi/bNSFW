@@ -229,6 +229,7 @@ cbsnews.com
 censor.net
 channelnewsasia.com
 chicagotribune.com
+chinadaily.com.cn
 chronicleonline.com
 cnbc.com
 cnn.com
@@ -594,9 +595,18 @@ vreme.com
 # .................................................................................................................
 # W
 
+washingtonexaminer.com
+washingtonpost.com
+welt.de
 wionews.com
+wired.com
 worldpoliticsreview.com
 wvnews.com
+
+# .................................................................................................................
+# Z
+
+zeit.de
 
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # TABLOIDS
@@ -838,7 +848,6 @@ opusteno.rs
 pagesix.com
 parade.com
 parismatch.com
-pbs.org
 people.com
 perezhilton.com
 personaglia.com
