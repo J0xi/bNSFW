@@ -19,6 +19,11 @@ nationalsecurityjournal.org
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # 2. MAGAZINES
 # .................................................................................................................
+# C
+
+cordmagazine.com
+
+# .................................................................................................................
 # D
 
 divamagazin.rs
@@ -26,11 +31,15 @@ divamagazin.rs
 # .................................................................................................................
 # E
 
+elle.com
+elle.com.au
+elle.de
 esquire.com
 
 # .................................................................................................................
 # F
 
+fashonmagazine.com
 foreignaffairs.com
 
 # .................................................................................................................
@@ -100,44 +109,77 @@ zenskimagazin.rs
 # 123van
 
 6abc.com
+7news.com.au
+19fortyfive.com
+
+021.rs
+24sata.hr
+24sedam.rs
 
 # .................................................................................................................
 # A
 
+abc7.com
 abc7chicago.com
+abc7news.com
+abc7ny.com
 abc13.com
 abc30.com
 abcnews.com
 abcnews.go.com
 al.com
+aljazeera.com
+aljazeera.net
+america-times.com
 aol.co.uk
 aol.com
 apnews.com
+arabnews.com
 asiaone.com
+axios.com
 azernews.az
+
+aloonline.me
 
 # .................................................................................................................
 # B
 
+b92.net
+balkaninsight.com
 balkanview.com
+balkanweb.com
+bbc.co.uk
+bbc.com
+belfasttelegraph.co.uk
 betabriefing.com
+bloomberg.com
 bluewin.ch
+bostonglobe.com
 bostonherald.com
 brusselstimes.com
 businessmirror.com.ph
+business-standard.com
+businessinsider.com
 
 blic.rs
 
 # .................................................................................................................
 # C
 
+catholiccourier.com
+cbc.ca
 cbs17.com
+cbsnews.com
 censor.net
+channelnewsasia.com
 chicagotribune.com
 chronicleonline.com
+cnbc.com
 cnn.com
 cnnindonesia.com
 coloradopolitics.com
+csmonitor.com
+ctnews.ca
 cyprus-mail.com
 
 crna-hronika.info
@@ -149,15 +191,24 @@ dailybeirut.com
 dailycorinthian.com
 dailypost.ng
 dailyrecord.co.uk
+dailysabah.com
+dailysignal.com
 dailytelegraph.com.au
 delhimagazine.com
+democracynow.org
+dw.com
 
+danas.rs
+direktno.rs
 diplomacyandcommerce.rs
+dnevno.rs
 
 # .................................................................................................................
 # E
 
 egyptdailynews.com
+ekathimerini.com
+elpais.com
 euronews.al
 eunews.it
 eutoday.net
@@ -167,10 +218,16 @@ expressandstar.com
 # .................................................................................................................
 # F
 
-foxbusiness.com
-foxnews.com
 france24.com
 freemalaysiatoday.com
+fastcompany.com
+firstpost.com
+forbes.com
+foreignpolicy.com
+fortune.com
+foxbusiness.com
+foxnews.com
+ft.com
 
 fokus.ba
 
@@ -179,12 +236,18 @@ fokus.ba
 
 gazettengr.com
 gazetteherald.co.uk
+geopoliticalmonitor.com
 geopolitika.ru
+globalbankingandfinance.com
 globalcomment.com
 globalinfo.az
+globalmediaplanet.info
+globalnews.ca
 globaltimes.cn
+greekcitytimes.com
 greenwichtime.com
 guardian.ng
+gulfnews.com
 
 glasjuga.rs
 
@@ -307,19 +370,53 @@ story.hr
 # .................................................................................................................
 # T
 
+tass.com
 tbsnews.net
 telegrafi.com
+telegraph.co.uk
 telegraphindia.com
+the-independent.com
 theamericanconservative.com
+theaustralian.com.au
 theasiatoday.org
+theatlantic.com
+theconversation.com
+thedailybeast.com
 thedailyreview.com
 thediplomaticinsight.com
 thefederal.com
+theglobeandmail.com
+theguardian.com
+thehindu.com
 thenation.com
 thenewdaily.com.au
 thestatesman.com
 timesnownews.com
 trtworld.com
+
+tanjug.rs
+telegraf.rs
+
+
+
+thefamouspeople.com
+theguardian.com
+thehill.com
+thelist.com
+themoscowtimes.com
+thenationalherald.com
+thenationalnews.com
+thetimes.com
+theverge.com
+theweek.in
+thewrap.com
+time.com
+timesofisrael.com
+townandcountrymag.com
+truthout.org
+truthsocial.com
+turkiyetoday.com
+tvguide.com
 
 # .................................................................................................................
 # U
