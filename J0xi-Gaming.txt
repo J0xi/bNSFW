@@ -4,145 +4,144 @@
 # https://raw.githubusercontent.com/J0xi/bNSFW/refs/heads/main/J0xi-Gaming.txt
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # .................................................................................................................
-# [A]
+# A
 
-abandonware, achievement, activision, addon, adventure, ageofempire, animeskin, apk, apkcombo
-apkdownload, apkfile, apkmirror , apkmod, apkmonk, apkpure, apks, apksmod, apkstore
-appapk, appapks, appsapk, appsapks, aptoide, arcade, arknights, arqade, atari
-
-# .................................................................................................................
-# [B]
-
-bandai, battle, battlefield, battlestar, bethesda, blizzard, boardgame, borderlands, bossfight, bounty, builds
+# abandonware, achievement, activision, addon, adventure, ageofempire, animeskin, apk, apkcombo
+# apkdownload, apkfile, apkmirror , apkmod, apkmonk, apkpure, apks, apksmod, apkstore
+# appapk, appapks, appsapk, appsapks, aptoide, arcade, arknights, arqade, atari
 
 # .................................................................................................................
-# [C]
+# B
 
-callofduty, candy-crush, candycrush, capcom, challenge, challenger, champ, champion, characterdesign
-cheat, cheatdb, cheater, cheatmenu, cheats, checkmate, chess, clashofclans, codhack, codhacks
-console, cosplay, counterstrike, crack, csgo
+# bandai, battle, battlefield, battlestar, bethesda, blizzard, boardgame, borderlands, bossfight, bounty, builds
 
 # .................................................................................................................
-# [D]
+# C
 
-deathmatch, destructoid, devmod, devmodapk, devs, diablo, dlc, dragonball, dragonquest, droid
-droidapk, droidgame, droidgames, droidmod, droids, dualshock, dungeon
-
-# .................................................................................................................
-# [E]
-
-eagame, eaorigin, eldenring, elderscroll, epicnpc, esport
+# callofduty, candy-crush, candycrush, capcom, challenge, challenger, champ, champion, characterdesign
+# cheat, cheatdb, cheater, cheatmenu, cheats, checkmate, chess, clashofclans, codhack, codhacks
+# console, cosplay, counterstrike, crack, csgo
 
 # .................................................................................................................
-# [F]
+# D
 
-fallout, fanboy, fandom, fandomwire, fanpop, fantasy, fantasyesport, farming-simulator, ffx
-finalfantasy, fortbuilds, fortnite, fps
-
-# .................................................................................................................
-# [G]
-
-game, gameapk, gamebattle, gamebiz, gameboost, gamedb, gamedeals, gamedev, gamefaq, gamegear
-gamehack, gameinformer, gameloft, gamemap, gamemaps, gamemod, gamenews, gamepass, gamepedia
-gamepress, gamer, gamer-mods, gamereactor, gamerpedia, gamerz, games, gamesnexus, gamesnexus
-gamespace, gamespot, gamesradar, gamestrategy, gamewatch, gameworkshop
-gamex, gaming, gamingear, gamingforum, gamingleague, gamingnews, gearsofwar, geek
-genshin, gmodstore, godmode, grandtheftauto, gta, gta4, gta5, gta6, gtaforum, gtav, gtavicecity, guildwar
+# deathmatch, destructoid, devmod, devmodapk, devs, diablo, dlc, dragonball, dragonquest, droid
+# droidapk, droidgame, droidgames, droidmod, droids, dualshock, dungeon
 
 # .................................................................................................................
-# [H]
+# E
 
-hacker, hackers, hackerz, hacks, hackthegame, halo, heroesofnewerth, hitman, howlongtobeat
+# eagame, eaorigin, eldenring, elderscroll, epicnpc, esport
 
 # .................................................................................................................
-# [I]
+# F
+
+# fallout, fanboy, fandom, fandomwire, fanpop, fantasy, fantasyesport, farming-simulator, ffx
+# finalfantasy, fortbuilds, fortnite, fps
+
+# .................................................................................................................
+# G
+
+# game, gameapk, gamebattle, gamebiz, gameboost, gamedb, gamedeals, gamedev, gamefaq, gamegear
+# gamehack, gameinformer, gameloft, gamemap, gamemaps, gamemod, gamenews, gamepass, gamepedia
+# gamepress, gamer, gamer-mods, gamereactor, gamerpedia, gamerz, games, gamesnexus, gamesnexus
+# gamespace, gamespot, gamesradar, gamestrategy, gamewatch, gameworkshop
+# gamex, gaming, gamingear, gamingforum, gamingleague, gamingnews, gearsofwar, geek
+# genshin, gmodstore, godmode, grandtheftauto, gta, gta4, gta5, gta6, gtaforum, gtav, gtavicecity, guildwar
+
+# .................................................................................................................
+# H
+
+# hacker, hackers, hackerz, hacks, hackthegame, halo, heroesofnewerth, hitman, howlongtobeat
+
+# .................................................................................................................
+# I
 
 ign,ignguides, indie, indiegame
 
 # .................................................................................................................
-# [J]
+# J
 
 jeux, joystick, juego, juegos
 
 # .................................................................................................................
-# [K]
+# K
 
 konami, kotaku
 
 # .................................................................................................................
-# [L]
+# L
 
-launch, launcher, leagueoflegends, left4dead, levelup, livegame, livegaming, livestream
-
-# .................................................................................................................
-# [H]
-
-
-mahjong, mastermod, metacritic, minecraft, mini-clip, miniclip, minijuego, mmo, mmorpg
-mobilegame, mod, modapk, modapkdl, modd, moddb, modder, modders, modding, moddroid
-modgame, mods, modsapk, modsgame, modshost, modslab, modstore, modworkshop
-modx, modz, modzapk, monsterhunter
+# launch, launcher, leagueoflegends, left4dead, levelup, livegame, livegaming, livestream
 
 # .................................................................................................................
-# [N]
+# M
 
-n4g, nerd, nerdreactor, nexusmods, nintendo
+# mahjong, mastermod, metacritic, minecraft, mini-clip, miniclip, minijuego, mmo, mmorpg
+# mobilegame, mod, modapk, modapkdl, modd, moddb, modder, modders, modding, moddroid
+# modgame, mods, modsapk, modsgame, modshost, modslab, modstore, modworkshop
+# modx, modz, modzapk, monsterhunter
 
 # .................................................................................................................
-# [O]
+# N
 
-openapk, overwatch
+# n4g, nerd, nerdreactor, nexusmods, nintendo
+
+# .................................................................................................................
+# O
+
+# openapk, overwatch
 
 # .................................................................................................................
 # [P]
 
-paidmods, patches, patchmypc, pcgamemod, pcgamer, pcgaming, pcmod, pcmods, pcmodz, play
-playerauction, playgame, playground, playstation, playthrough, pokemon, polygon, ps1
-ps2, ps3, ps4, ps5
+# paidmods, patches, patchmypc, pcgamemod, pcgamer, pcgaming, pcmod, pcmods, pcmodz, play
+# playerauction, playgame, playground, playstation, playthrough, pokemon, polygon, ps1
+# ps2, ps3, ps4, ps5
 
 # .................................................................................................................
 # [Q]
 
-quiz
+# quiz
 
 # .................................................................................................................
 # [R]
 
-realm,replay, residentevil, riotgames, rockpapershotgun, rockstar, rockstargame, rockstargames
-rockstarintel, rockstarnexus, rpg, rpg, rune, runescape
+# realm,replay, residentevil, riotgames, rockpapershotgun, rockstar, rockstargame, rockstargames
+# rockstarintel, rockstarnexus, rpg, rpg, rune, runescape
 
 # .................................................................................................................
 # [S]
 
-sega, sims, simulator, solitaire, spele, spiel, spiele, spoof, spoofer, stadia, steam
-steamcommunity, steamdb, steampowered, steamunlock, stream, streaming, streamz, sudoku
+# sega, sims, simulator, solitaire, spele, spiel, spiele, spoof, spoofer, stadia, steam
+# steamcommunity, steamdb, steampowered, steamunlock, stream, streaming, streamz, sudoku
 
 # .................................................................................................................
 # [T]
 
-titanfall, trophies, trophy, twitch, twitchcon
+# titanfall, trophies, trophy, twitch, twitchcon
 
 # .................................................................................................................
 # [U]
 
-ubisoft, unlock
+# ubisoft, unlock
 
 # .................................................................................................................
 # [V]
 
-valve, valvecommunity, vg247, videogame, vmodcheat
+# valve, valvecommunity, vg247, videogame, vmodcheat
 
 # .................................................................................................................
 # [W]
 
-walkthrough, warcraft, warframe, warframe, warhammer, warhammer, wii, winmods
+# walkthrough, warcraft, warframe, warframe, warhammer, warhammer, wii, winmods
 
 # .................................................................................................................
 # [X]
 
-x360, xbox, xmod
+# x360, xbox, xmod
 
 # .................................................................................................................
 # [Z]
 
-zelda, zeldadungeon
+# zelda, zeldadungeon
