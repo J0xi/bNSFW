@@ -24,6 +24,16 @@ nationalsecurityjournal.org
 divamagazin.rs
 
 # .................................................................................................................
+# E
+
+esquire.com
+
+# .................................................................................................................
+# F
+
+foreignaffairs.com
+
+# .................................................................................................................
 # G
 
 glamourmagazine.co.uk
@@ -87,7 +97,7 @@ zenskimagazin.rs
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # 3. NEWS
 # .................................................................................................................
-# 123
+# 123van
 
 6abc.com
 
@@ -97,10 +107,14 @@ zenskimagazin.rs
 abc7chicago.com
 abc13.com
 abc30.com
+abcnews.com
 abcnews.go.com
+al.com
 aol.co.uk
 aol.com
+apnews.com
 asiaone.com
+azernews.az
 
 # .................................................................................................................
 # B
@@ -121,6 +135,7 @@ cbs17.com
 censor.net
 chicagotribune.com
 chronicleonline.com
+cnn.com
 cnnindonesia.com
 coloradopolitics.com
 cyprus-mail.com
@@ -153,6 +168,7 @@ expressandstar.com
 # F
 
 foxbusiness.com
+foxnews.com
 france24.com
 freemalaysiatoday.com
 
@@ -185,6 +201,7 @@ ibtimes.com
 ibtimes.sg
 indianexpress.com
 indiatvnews.com
+indonesianpost.com
 irishexaminer.com
 irishstar.com
 
@@ -214,7 +231,11 @@ londonlovesbusiness.com
 # M
 
 messenger-inquirer.com
+minuto30.com
 moderndiplomacy.eu
+msn.com
+mundoamerica.com
+mynewsla.com
 
 # .................................................................................................................
 # N
@@ -222,6 +243,7 @@ moderndiplomacy.eu
 nbcnewyork.com
 nbcwashington.com
 ndtv.com
+newrepublic.com
 news-pravda.com
 news24online.com
 newsday.com
@@ -229,6 +251,7 @@ newsx.com
 niskevesti.rs
 ntd.com
 nydailynews.com
+nytimes.com
 
 nedeljnik.rs
 novinarnica.net
@@ -236,6 +259,7 @@ novinarnica.net
 # .................................................................................................................
 # O
 
+oregonlive.com
 outlookindia.com
 
 # .................................................................................................................
@@ -252,6 +276,7 @@ pobjeda.me
 # .................................................................................................................
 # R
 
+rawstory.com
 rbth.com
 republicworld.com
 rfi.fr
@@ -299,12 +324,13 @@ trtworld.com
 # .................................................................................................................
 # U
 
+usatoday.com
 ubn.news
 
 # .................................................................................................................
 # V
 
-vanguardngr.news
+vanguardngr.com
 
 vojvodinauzivo.rs
 
