@@ -18,6 +18,8 @@
 # .................................................................................................................
 # C
 
+chess.com
+
 # callofduty, candy-crush, candycrush, capcom, challenge, challenger, champ, champion, characterdesign
 # cheat, cheatdb, cheater, cheatmenu, cheats, checkmate, chess, clashofclans, codhack, codhacks
 # console, cosplay, counterstrike, crack, csgo
