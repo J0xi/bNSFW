@@ -91,6 +91,9 @@ lokimagazine.com
 # M
 
 magazinbalkan.eu
+magazinec.com
+marieclaire.com
+marieclaire.com.au
 monocle.com
 
 magazin.novosti.rs
@@ -127,6 +130,7 @@ starmagazine.com
 # T
 
 therake.com
+time.com
 townandcountrymag.com
 
 # .................................................................................................................
@@ -232,6 +236,7 @@ cnnindonesia.com
 coloradopolitics.com
 csmonitor.com
 ctnews.ca
+ctvnews.ca
 cyprus-mail.com
 
 crna-hronika.info
@@ -400,6 +405,7 @@ ndtv.com
 neweasterneurope.eu
 newindianexpress.com
 newrepublic.com
+news.cn
 news-pravda.com
 news.com.au
 news.google.com
@@ -538,11 +544,21 @@ theguardian.com
 thehill.com
 thehindu.com
 thelist.com
+themoscowtimes.com
 thenation.com
+thenationalherald.com
+thenationalnews.com
 thenewdaily.com.au
 thestatesman.com
+thetimes.com
+theverge.com
+theweek.in
+thewrap.com
 timesnownews.com
+timesofisrael.com
 trtworld.com
+truthout.org
+turkiyetoday.com
 
 tanjug.rs
 telegraf.rs
@@ -566,14 +582,14 @@ vice.com
 vicemedia.com
 vicenews.com
 voanews.com
+vox.com
+voxeurop.eu
+vulture.com
 
 vecernji.hr
 vijesti.me
 vojvodinauzivo.rs
-vox.com
-voxeurop.eu
 vreme.com
-vulture.com
 
 # .................................................................................................................
 # W
