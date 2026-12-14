@@ -95,55 +95,55 @@ konami, kotaku
 # openapk, overwatch
 
 # .................................................................................................................
-# [P]
+# P
 
 # paidmods, patches, patchmypc, pcgamemod, pcgamer, pcgaming, pcmod, pcmods, pcmodz, play
 # playerauction, playgame, playground, playstation, playthrough, pokemon, polygon, ps1
 # ps2, ps3, ps4, ps5
 
 # .................................................................................................................
-# [Q]
+# Q
 
 # quiz
 
 # .................................................................................................................
-# [R]
+# R
 
 # realm,replay, residentevil, riotgames, rockpapershotgun, rockstar, rockstargame, rockstargames
 # rockstarintel, rockstarnexus, rpg, rpg, rune, runescape
 
 # .................................................................................................................
-# [S]
+# S
 
 # sega, sims, simulator, solitaire, spele, spiel, spiele, spoof, spoofer, stadia, steam
 # steamcommunity, steamdb, steampowered, steamunlock, stream, streaming, streamz, sudoku
 
 # .................................................................................................................
-# [T]
+# T
 
 # titanfall, trophies, trophy, twitch, twitchcon
 
 # .................................................................................................................
-# [U]
+# U
 
 # ubisoft, unlock
 
 # .................................................................................................................
-# [V]
+# V
 
 # valve, valvecommunity, vg247, videogame, vmodcheat
 
 # .................................................................................................................
-# [W]
+# W
 
 # walkthrough, warcraft, warframe, warframe, warhammer, warhammer, wii, winmods
 
 # .................................................................................................................
-# [X]
+# X
 
 # x360, xbox, xmod
 
 # .................................................................................................................
-# [Z]
+# Z
 
 # zelda, zeldadungeon
