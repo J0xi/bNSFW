@@ -52,6 +52,11 @@ magazin.novosti.rs
 muskimagazin.rs
 
 # .................................................................................................................
+# N
+
+newlinesmag.com
+
+# .................................................................................................................
 # O
 
 okmagazine.com
@@ -104,6 +109,7 @@ betabriefing.com
 bluewin.ch
 bostonherald.com
 brusselstimes.com
+businessmirror.com.ph
 
 blic.rs
 
@@ -123,6 +129,7 @@ crna-hronika.info
 # .................................................................................................................
 # D
 
+dailybeirut.com
 dailycorinthian.com
 dailypost.ng
 dailyrecord.co.uk
@@ -134,8 +141,10 @@ diplomacyandcommerce.rs
 # .................................................................................................................
 # E
 
+egyptdailynews.com
 euronews.al
 eunews.it
+eutoday.net
 euroweeklynews.com
 expressandstar.com
 
@@ -155,7 +164,10 @@ gazettengr.com
 gazetteherald.co.uk
 geopolitika.ru
 globalcomment.com
+globalinfo.az
 globaltimes.cn
+greenwichtime.com
+guardian.ng
 
 glasjuga.rs
 
@@ -214,6 +226,7 @@ news24online.com
 newsday.com
 newsx.com
 niskevesti.rs
+ntd.com
 nydailynews.com
 
 nedeljnik.rs
@@ -277,6 +290,7 @@ thedailyreview.com
 thediplomaticinsight.com
 thefederal.com
 thenation.com
+thenewdaily.com.au
 thestatesman.com
 timesnownews.com
 trtworld.com
@@ -289,11 +303,15 @@ ubn.news
 # .................................................................................................................
 # V
 
+vanguardngr.news
+
 vojvodinauzivo.rs
 
 # .................................................................................................................
 # W
 
+wionews.com
+worldpoliticsreview.com
 wvnews.com
 
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
