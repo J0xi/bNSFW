@@ -299,201 +299,21 @@ atraktivnoonline.com
 # .................................................................................................................
 # B
 
+bollynewz.com
+bollywoodhappening.com
+bollywoodhungama.com
+bollywoodlife.com
+bossip.com
+buzzcanadalive.com
+buzzfeed.com
+buzzfeednews.com
+buzzpatrol.com
+buzzvee.com
+
 beep.rs
 belami.rs
 blogosfera.rs
 burek.com
-
-bollynewz.com
-bollywoodhappening.com
-bollywoodhungama.com
-bollywoodlife.com
-bossip.com
-buzzcanadalive.com
-buzzfeed.com
-buzzfeednews.com
-buzzpatrol.com
-buzzvee.com
-
-# .................................................................................................................
-# C
-
-cenzurisano.info
-clip.rs
-crnopile.com
-
-# .................................................................................................................
-# E
-
-ekskluziv.rs
-ekskluziva.ba
-ekspanzija.com
-eksplozija.com
-ekstremno.net
-elle.rs
-espreso.co
-espreso.co.rs
-espreso.rs
-estradnevesti.com
-estradni.com
-estradnje.com
-expresstabloid.ba
-
-# .................................................................................................................
-# F
-
-fenserka.com
-
-# .................................................................................................................
-# G
-
-grand.online
-grazia.rs
-
-# .................................................................................................................
-# H
-
-harpersbazaar.rs
-hypetv.rs
-
-# .................................................................................................................
-# I
-
-idjtv.com
-infolo.rs
-informer.rs
-
-# .................................................................................................................
-# J
-
-jakazena.com
-
-# .................................................................................................................
-# K
-
-karakter.rs
-kurir.rs
-
-# .................................................................................................................
-# L
-
-lepotaizdravlje.rs
-lepotica.rs
-lovesensa.rs
-ludujemo.info
-
-# .................................................................................................................
-# M
-
-magazin-tabloid.com
-marieclaire.rs
-minutzamene.com
-mojamodrica.info
-mondo.me
-mondo.rs
-mudrolije.org
-
-# .................................................................................................................
-# N
-
-najzena.rs
-nedeljnikafera.net
-nemazabranjenih.rs
-neodoljiva.com
-noizz.rs
-
-# .................................................................................................................
-# O
-
-opusteno.rs
-
-# .................................................................................................................
-# P
-
-paparazzo.ba
-paparazzo.rs
-pink-rs.com
-pink.rs
-pinkradio.rs
-pipl.com
-piplmetar.rs
-poznati.info
-pudlica.com
-pulsonline.rs
-
-# .................................................................................................................
-# R
-
-redportal.rs
-radaronline.com
-
-# .................................................................................................................
-# S
-
-skandal.in.rs
-skandalozno.net
-smuti.info
-story.rs
-svemirac.com
-sveopoznatima.com
-svet-scandal.rs
-svetskiradio.com
-
-# .................................................................................................................
-# T
-
-tamodaleko.co.rs
-tarzanija.com
-teenstar.rs
-toxictv.rs
-tracara.com
-tracarenje.com
-tracevi.com
-trendy.rs
-
-# .................................................................................................................
-# U
-
-udarno.co
-
-# .................................................................................................................
-# V
-
-vidisliku.com
-vipscena.com
-
-# .................................................................................................................
-# W
-
-wanted.rs
-
-# .................................................................................................................
-# Z
-
-zabavne-strane.com
-zadruga-uzivo.com
-zadrugavesti.com
-zbrka.com
-zenaportal.info
-zenskikutak.rs
-
-# .................................................................................................................
-# [2] 🇺🇸 🇨🇦 🇬🇧
-# .................................................................................................................
-
-# .................................................................................................................
-# B
-
-bollynewz.com
-bollywoodhappening.com
-bollywoodhungama.com
-bollywoodlife.com
-bossip.com
-buzzcanadalive.com
-buzzfeed.com
-buzzfeednews.com
-buzzpatrol.com
-buzzvee.com
 
 # .................................................................................................................
 # C
@@ -509,6 +329,10 @@ courthousenews.com
 cracked.com
 crazyrumors.com
 
+cenzurisano.info
+clip.rs
+crnopile.com
+
 # .................................................................................................................
 # D
 
@@ -521,6 +345,8 @@ dirt.com
 dirtywood.com
 dlisted.com
 dramapanda.com
+
+diplomacyandcommerce.rs
 
 # .................................................................................................................
 # E
@@ -540,12 +366,28 @@ ew.com
 express.co.uk
 extratv.com
 
+ekskluziv.rs
+ekskluziva.ba
+ekspanzija.com
+eksplozija.com
+ekstremno.net
+elle.rs
+espreso.co
+espreso.co.rs
+espreso.rs
+estradnevesti.com
+estradni.com
+estradnje.com
+expresstabloid.ba
+
 # .................................................................................................................
 # F
 
 fanforum.com
 fanpop.com
 flaunt.com
+
+fenserka.com
 
 # .................................................................................................................
 # G
@@ -559,6 +401,9 @@ goodmorningamerica.com
 goodstarvibes.com
 gq.com
 guyism.com
+
+grand.online
+grazia.rs
 
 # .................................................................................................................
 # H
@@ -579,6 +424,9 @@ hotlifestylenews.com
 huffingtonpost.es
 huffpost.com
 
+harpersbazaar.rs
+hypetv.rs
+
 # .................................................................................................................
 # I
 
@@ -590,6 +438,10 @@ internewscast.com
 intouchweekly.com
 irishmirror.ie
 
+idjtv.com
+infolo.rs
+informer.rs
+
 # .................................................................................................................
 # J
 
@@ -599,6 +451,14 @@ jcpost.com
 jimmyshowbiz.com
 justjared.com
 justjaredjr.com
+
+jakazena.com
+
+# .................................................................................................................
+# K
+
+karakter.rs
+kurir.rs
 
 # .................................................................................................................
 # L
@@ -611,6 +471,11 @@ lespipoles.com
 lifeandstylemag.com
 lipstickalley.com
 
+lepotaizdravlje.rs
+lepotica.rs
+lovesensa.rs
+ludujemo.info
+
 # .................................................................................................................
 # M
 
@@ -621,17 +486,32 @@ mirror.co.uk
 misdivas.com
 mrpaparazzi.com
 
+magazin-tabloid.com
+marieclaire.rs
+minutzamene.com
+mondo.me
+mondo.rs
+mudrolije.org
+
 # .................................................................................................................
 # N
 
 nickiswift.com
 nicolebitchy.com
 
+najzena.rs
+nedeljnikafera.net
+nemazabranjenih.rs
+neodoljiva.com
+noizz.rs
+
 # .................................................................................................................
 # O
 
 ok.co.uk
 oprahdaily.com
+
+opusteno.rs
 
 # .................................................................................................................
 # P
@@ -648,6 +528,17 @@ pulse.com.gh
 purepeople.com
 purseblog.com
 
+paparazzo.ba
+paparazzo.rs
+pink-rs.com
+pink.rs
+pinkradio.rs
+pipl.com
+piplmetar.rs
+poznati.info
+pudlica.com
+pulsonline.rs
+
 # .................................................................................................................
 # R
 
@@ -656,6 +547,9 @@ realityblurb.com
 realitytea.com
 rihannadaily.com
 rsvplive.ie
+
+redportal.rs
+radaronline.com
 
 # .................................................................................................................
 # S
@@ -675,6 +569,16 @@ spreadit.org
 starcasm.net
 starstyle.com
 stylecaster.com
+
+samoprovereno.com
+skandal.in.rs
+skandalozno.net
+smuti.info
+story.rs
+svemirac.com
+sveopoznatima.com
+svet-scandal.rs
+svetskiradio.com
 
 # .................................................................................................................
 # T
@@ -705,16 +609,30 @@ tmz.com
 today.com
 toofab.com
 
+tamodaleko.co.rs
+tarzanija.com
+teenstar.rs
+toxictv.rs
+tracara.com
+tracarenje.com
+tracevi.com
+trendy.rs
+
 # .................................................................................................................
 # U
 
 uscelebstimes.com
+
+udarno.co
 
 # .................................................................................................................
 # V
 
 viciousrumors.com
 vipflux.com
+
+vidisliku.com
+vipscena.com
 
 # .................................................................................................................
 # W
@@ -725,6 +643,8 @@ whowhatwear.com
 wonderwall.com
 woofactor.com
 worldhotnews.net
+
+wanted.rs
 
 # .................................................................................................................
 # X
@@ -737,3 +657,7 @@ x17online.com
 zalebs.com
 zoomtventertainment.com
 
+zabavne-strane.com
+zadruga-uzivo.com
+zadrugavesti.com
+zbrka.com
