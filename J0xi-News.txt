@@ -57,6 +57,11 @@ muskimagazin.rs
 okmagazine.com
 
 # .................................................................................................................
+# R
+
+revistavanityfair.es
+
+# .................................................................................................................
 # S
 
 starmagazine.com
@@ -98,6 +103,7 @@ balkanview.com
 betabriefing.com
 bluewin.ch
 bostonherald.com
+brusselstimes.com
 
 blic.rs
 
@@ -118,15 +124,19 @@ crna-hronika.info
 # D
 
 dailycorinthian.com
+dailypost.ng
 dailyrecord.co.uk
 dailytelegraph.com.au
 delhimagazine.com
+
+diplomacyandcommerce.rs
 
 # .................................................................................................................
 # E
 
 euronews.al
 eunews.it
+euroweeklynews.com
 expressandstar.com
 
 # .................................................................................................................
@@ -134,6 +144,7 @@ expressandstar.com
 
 foxbusiness.com
 france24.com
+freemalaysiatoday.com
 
 fokus.ba
 
@@ -161,6 +172,7 @@ ibtimes.com
 ibtimes.sg
 indianexpress.com
 indiatvnews.com
+irishexaminer.com
 irishstar.com
 
 # .................................................................................................................
@@ -197,6 +209,7 @@ moderndiplomacy.eu
 nbcnewyork.com
 nbcwashington.com
 ndtv.com
+news-pravda.com
 news24online.com
 newsday.com
 newsx.com
@@ -214,6 +227,7 @@ outlookindia.com
 # .................................................................................................................
 # P
 
+palestinechronicle.com
 pravdareport.com
 prishtinainsight.com
 
@@ -224,8 +238,8 @@ pobjeda.me
 # .................................................................................................................
 # R
 
+rbth.com
 republicworld.com
-revistavanityfair.es
 rfi.fr
 
 rtvpancevo.rs
@@ -238,9 +252,12 @@ sarawaktribune.com
 sfgate.com
 sia.az
 sofiaglobe.com
+sott.net
 spectrumlocalnews.com
 sputnikglobe.com
 sputnikmediabank.com
+sputniknews.africa
+sputniknews.in
 
 serbiamonthly.com
 slobodnadalmacija.hr
@@ -261,6 +278,7 @@ thediplomaticinsight.com
 thefederal.com
 thenation.com
 thestatesman.com
+timesnownews.com
 trtworld.com
 
 # .................................................................................................................
@@ -345,8 +363,6 @@ dirt.com
 dirtywood.com
 dlisted.com
 dramapanda.com
-
-diplomacyandcommerce.rs
 
 # .................................................................................................................
 # E
@@ -509,6 +525,7 @@ noizz.rs
 # O
 
 ok.co.uk
+oneindia.com
 oprahdaily.com
 
 opusteno.rs
