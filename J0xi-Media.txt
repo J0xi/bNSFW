@@ -542,6 +542,7 @@ nedeljnik.rs
 nezavisne.com
 niskevesti.rs
 nin.rs
+nova.rs
 novinarnica.net
 novine.info
 novosti.rs
