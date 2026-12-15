@@ -69,9 +69,11 @@ forum.krstarica.com
 # .................................................................................................................
 # M
 
+# d
 medium.com
 minecraftforum.net
 
+# sd
 forums.macrumors.com
 
 # .................................................................................................................
@@ -82,16 +84,20 @@ forums.pcgamer.com
 # .................................................................................................................
 # R
 
+# d
 resetera.com
 
+# sd
 devforum.roblox.com
 help.roblox.com
 
 # .................................................................................................................
 # S
 
+# d
 steamcommunity.com
 
+# sd
 community.secondlife.com
 forums.somethingawful.com
 forums.spacebattles.com
@@ -104,8 +110,10 @@ forums.unrealengine.com
 # .................................................................................................................
 # W
 
+# d
 worthychristianforums.com
 
+# sd
 forums.warframe.com
 forum.warthunder.com
 
@@ -160,6 +168,7 @@ foreignaffairs.com
 glamourmagazine.co.uk
 graziamagazine.com
 
+...
 gloria.hr
 gloria.rs
 
@@ -175,6 +184,7 @@ harpersbazaar.de
 harpersbazaar.mx
 hellomagazine.com
 
+...
 hellomagazin.rs
 
 # .................................................................................................................
@@ -196,6 +206,7 @@ marieclaire.com
 marieclaire.com.au
 monocle.com
 
+...
 magazin.novosti.rs
 muskimagazin.rs
 
@@ -267,6 +278,7 @@ zenskimagazin.rs
 7news.com.au
 19fortyfive.com
 
+...
 021.rs
 24sata.hr
 24sedam.rs
@@ -294,6 +306,7 @@ asiaone.com
 axios.com
 azernews.az
 
+...
 aloonline.me
 
 # .................................................................................................................
@@ -317,6 +330,7 @@ businessmirror.com.ph
 business-standard.com
 businessinsider.com
 
+...
 blic.rs
 
 # .................................................................................................................
@@ -341,6 +355,7 @@ ctnews.ca
 ctvnews.ca
 cyprus-mail.com
 
+...
 crna-hronika.info
 
 # .................................................................................................................
@@ -357,6 +372,7 @@ delhimagazine.com
 democracynow.org
 dw.com
 
+...
 danas.rs
 direktno.rs
 diplomacyandcommerce.rs
@@ -379,6 +395,7 @@ europeanwesternbalkans.com
 euroweeklynews.com
 expressandstar.com
 
+...
 euronews.rs
 
 # .................................................................................................................
@@ -395,6 +412,7 @@ foxbusiness.com
 foxnews.com
 ft.com
 
+...
 fokus.ba
 
 # .................................................................................................................
@@ -415,6 +433,7 @@ greenwichtime.com
 guardian.ng
 gulfnews.com
 
+...
 glasjuga.rs
 
 # .................................................................................................................
@@ -423,6 +442,7 @@ glasjuga.rs
 hindustantimes.com
 huffingtonpost.co.uk
 
+...
 haberler.com
 hercegovina.info
 
@@ -444,6 +464,7 @@ irishexaminer.com
 irishstar.com
 irishtimes.com
 
+...
 insajder.net
 istinomer.rs
 index.hr
@@ -454,6 +475,7 @@ index.hr
 japantimes.co.jp
 jpost.com
 
+...
 jutarnji.hr
 
 # .................................................................................................................
@@ -465,6 +487,7 @@ kurdistan24.net
 kyivindependent.com
 kyivpost.com
 
+...
 kossev.info
 kosovo-online.com
 
@@ -533,6 +556,7 @@ nypost.com
 nytimes.com
 nzherald.co.nz
 
+...
 n1info.ba
 n1info.hr
 n1info.rs
@@ -571,6 +595,7 @@ prishtinainsight.com
 prnewswire.com
 prospectmagazine.co.uk
 
+...
 pravda.rs
 press.co.me
 pobjeda.me
@@ -585,6 +610,7 @@ reuters.com
 rferl.org
 rfi.fr
 
+...
 radiosrbija.org
 republika.rs
 rts.rs
@@ -612,6 +638,7 @@ sputniknews.in
 standard.co.uk
 straitstimes.com
 
+...
 sd.rs
 serbiamonthly.com
 serbiantimes.info
@@ -664,6 +691,7 @@ trtworld.com
 truthout.org
 turkiyetoday.com
 
+...
 tanjug.rs
 telegraf.rs
 
@@ -690,6 +718,7 @@ vox.com
 voxeurop.eu
 vulture.com
 
+...
 vecernji.hr
 vijesti.me
 vojvodinauzivo.rs
@@ -724,6 +753,7 @@ allaboutthetea.com
 allure.com
 allwomenstalk.com
 
+...
 alo.rs
 ana.rs
 aska.rs
@@ -744,6 +774,7 @@ buzzfeednews.com
 buzzpatrol.com
 buzzvee.com
 
+...
 beep.rs
 belami.rs
 blogosfera.rs
@@ -763,6 +794,7 @@ courthousenews.com
 cracked.com
 crazyrumors.com
 
+...
 cenzurisano.info
 clip.rs
 crnopile.com
@@ -798,6 +830,7 @@ ew.com
 express.co.uk
 extratv.com
 
+...
 ekskluziv.rs
 ekskluziva.ba
 ekspanzija.com
@@ -819,6 +852,7 @@ fanforum.com
 fanpop.com
 flaunt.com
 
+...
 fenserka.com
 
 # .................................................................................................................
@@ -834,6 +868,7 @@ goodstarvibes.com
 gq.com
 guyism.com
 
+...
 grand.online
 grazia.rs
 
@@ -856,6 +891,7 @@ hotlifestylenews.com
 huffingtonpost.es
 huffpost.com
 
+...
 harpersbazaar.rs
 hypetv.rs
 
@@ -870,6 +906,7 @@ internewscast.com
 intouchweekly.com
 irishmirror.ie
 
+...
 idjtv.com
 infolo.rs
 informer.rs
@@ -884,6 +921,7 @@ jimmyshowbiz.com
 justjared.com
 justjaredjr.com
 
+...
 jakazena.com
 
 # .................................................................................................................
@@ -903,6 +941,7 @@ lespipoles.com
 lifeandstylemag.com
 lipstickalley.com
 
+...
 lepotaizdravlje.rs
 lepotica.rs
 lovesensa.rs
@@ -918,6 +957,7 @@ mirror.co.uk
 misdivas.com
 mrpaparazzi.com
 
+...
 magazin-tabloid.com
 marieclaire.rs
 minutzamene.com
@@ -931,6 +971,7 @@ mudrolije.org
 nickiswift.com
 nicolebitchy.com
 
+...
 najzena.rs
 nedeljnikafera.net
 nemazabranjenih.rs
@@ -944,6 +985,7 @@ ok.co.uk
 oneindia.com
 oprahdaily.com
 
+...
 opusteno.rs
 
 # .................................................................................................................
@@ -961,6 +1003,7 @@ pulse.com.gh
 purepeople.com
 purseblog.com
 
+...
 paparazzo.ba
 paparazzo.rs
 pink-rs.com
@@ -981,6 +1024,7 @@ realitytea.com
 rihannadaily.com
 rsvplive.ie
 
+...
 redportal.rs
 radaronline.com
 
@@ -1003,6 +1047,7 @@ starcasm.net
 starstyle.com
 stylecaster.com
 
+...
 samoprovereno.com
 skandal.in.rs
 skandalozno.net
@@ -1041,6 +1086,7 @@ tmz.com
 today.com
 toofab.com
 
+...
 tamodaleko.co.rs
 tarzanija.com
 teenstar.rs
@@ -1055,6 +1101,7 @@ trendy.rs
 
 uscelebstimes.com
 
+...
 udarno.co
 
 # .................................................................................................................
@@ -1063,6 +1110,7 @@ udarno.co
 viciousrumors.com
 vipflux.com
 
+...
 vidisliku.com
 vipscena.com
 
@@ -1076,6 +1124,7 @@ wonderwall.com
 woofactor.com
 worldhotnews.net
 
+...
 wanted.rs
 
 # .................................................................................................................
@@ -1089,6 +1138,7 @@ x17online.com
 zalebs.com
 zoomtventertainment.com
 
+...
 zabavne-strane.com
 zadruga-uzivo.com
 zadrugavesti.com
