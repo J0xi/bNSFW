@@ -1004,8 +1004,6 @@ parismatch.com
 people.com
 perezhilton.com
 personaglia.com
-popcrush.com
-popsugar.com
 pulse.com.gh
 purepeople.com
 purseblog.com
@@ -1093,8 +1091,6 @@ today.com
 toofab.com
 
 ...
-tamodaleko.co.rs
-tarzanija.com
 teenstar.rs
 toxictv.rs
 tracara.com
@@ -1117,7 +1113,6 @@ viciousrumors.com
 vipflux.com
 
 ...
-vidisliku.com
 vipscena.com
 
 # .................................................................................................................
