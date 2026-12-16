@@ -6,9 +6,24 @@
 # .................................................................................................................
 # Keywords
 
+# C
 /cocaine/
-/ganja/
-/heroin/
-/kush/
-/marijuana/
+
+# E
 /ecstasy/
+
+# G
+/ganja/
+
+# H
+/heroin/
+/hookah/
+
+# K
+/kush/
+
+# M
+/marijuana/
+
+# S
+/shisha/
