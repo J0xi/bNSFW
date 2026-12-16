@@ -3,54 +3,11 @@
 # https://github.com/J0xi/bNSFW/blob/main/J0xi-Tabloids.txt
 # https://raw.githubusercontent.com/J0xi/bNSFW/refs/heads/main/J0xi-Tabloids.txt
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
-
-# ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
-
-# ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
-# 4. NEWS SITES
-# .................................................................................................................
-# 123van
-
-6abc.com
-7news.com.au
-19fortyfive.com
-
-...
-021.rs
-24sata.hr
-24sedam.rs
-
 # .................................................................................................................
 # A
 
-abc13.com
-abc30.com
-abc7.com
-abc7chicago.com
-abc7news.com
-abc7ny.com
-abcnews.com
-abcnews.go.com
-accessonline.com
 accessonline.com
 aceshowbiz.com
-aceshowbiz.com
-affairpost.com
-affairpost.com
-al.com
-aljazeera.com
-aljazeera.net
-allure.com
-allure.com
-allwomenstalk.com
-america-times.com
-aol.co.uk
-aol.com
-apnews.com
-arabnews.com
-asiaone.com
-axios.com
-azernews.az
 
 ...
 aloonline.me
@@ -62,23 +19,6 @@ atraktivnoonline.com
 # .................................................................................................................
 # B
 
-b92.net
-balkaninsight.com
-balkanview.com
-balkanweb.com
-bbc.co.uk
-bbc.com
-belfasttelegraph.co.uk
-betabriefing.com
-bloomberg.com
-bloombergadria.com
-bluewin.ch
-bostonglobe.com
-bostonherald.com
-brusselstimes.com
-businessmirror.com.ph
-business-standard.com
-businessinsider.com
 bollynewz.com
 bollywoodhappening.com
 bollywoodhungama.com
@@ -100,11 +40,6 @@ burek.com
 # .................................................................................................................
 # C
 
-canadianaffairs.news
-catholiccourier.com
-cbc.ca
-cbs17.com
-cbsnews.com
 celebmafia.com
 censor.net
 channelnewsasia.com
@@ -118,11 +53,6 @@ cnbc.com
 cnn.com
 cnnindonesia.com
 cocoperez.com
-coloradopolitics.com
-contactvip.com
-cosmopolitan.com
-courthousenews.com
-cracked.com
 crazyrumors.com
 csmonitor.com
 ctnews.ca
@@ -813,8 +743,6 @@ samoprovereno.com
 skandal.in.rs
 skandalozno.net
 smuti.info
-story.rs
-svemirac.com
 sveopoznatima.com
 svet-scandal.rs
 svetskiradio.com
