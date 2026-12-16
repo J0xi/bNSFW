@@ -509,9 +509,7 @@ truthout.org
 turkiyetoday.com
 
 ...
-tanjug.rs
 teenstar.rs
-telegraf.rs
 toxictv.rs
 tracara.com
 tracarenje.com
@@ -521,16 +519,7 @@ trendy.rs
 # .................................................................................................................
 # U
 
-ubn.news
-ukrinform.net
-united24media.com
-upi.com
-usatoday.com
 uscelebstimes.com
-usnews.com
-
-...
-udarno.co
 
 # .................................................................................................................
 # V
@@ -548,28 +537,16 @@ voxeurop.eu
 vulture.com
 
 ...
-vecernji.hr
-vijesti.me
 vipscena.com
-vojvodinauzivo.rs
-vreme.com
 
 # .................................................................................................................
 # W
 
-washingtonexaminer.com
-washingtonpost.com
-welt.de
 whosdatedwho.com
 whowhatwear.com
-wionews.com
-wired.com
 wonderwall.com
 woofactor.com
 worldhotnews.net
-worldpoliticsreview.com
-wtop.com
-wvnews.com
 
 ...
 wanted.rs
@@ -598,22 +575,8 @@ zvornikdanas.com
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # 5. TABLOIDS
-# .................................................................................................................
-
 # .................................................................................................................
 # F
 
@@ -668,19 +631,8 @@ informer.rs
 
 janetcharltonshollywood.com
 jaynestars.com
-jcpost.com
-jimmyshowbiz.com
 justjared.com
 justjaredjr.com
-
-...
-jakazena.com
-
-# .................................................................................................................
-# K
-
-karakter.rs
-kurir.rs
 
 # .................................................................................................................
 # L
@@ -688,13 +640,9 @@ kurir.rs
 lacelebs.co
 laineygossip.com
 lawebdelasfamosas.com
-le-show-biz.org
-lespipoles.com
-lifeandstylemag.com
 lipstickalley.com
 
 ...
-lepotaizdravlje.rs
 lepotica.rs
 lovesensa.rs
 ludujemo.info
@@ -702,22 +650,13 @@ ludujemo.info
 # .................................................................................................................
 # M
 
-marieclaire.co.uk
-marieclaire.com
-metro.co.uk
-mirror.co.uk
 misdivas.com
 mrpaparazzi.com
 
 ...
 magazin-tabloid.com
 marieclaire.rs
-mondo.me
-mondo.rs
 mudrolije.org
-# .................................................................................................................
-# P
-
 
 # .................................................................................................................
 # S
