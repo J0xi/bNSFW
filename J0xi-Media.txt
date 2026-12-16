@@ -30,6 +30,9 @@ substack.com
 communities.apple.com
 discussions.apple.com
 
+...
+ana.rs
+
 # .................................................................................................................
 # B
 
@@ -60,7 +63,6 @@ forum.krstarica.com
 # M
 
 # d
-medium.com
 minecraftforum.net
 
 # sd
@@ -279,17 +281,26 @@ zenskimagazin.rs
 # .................................................................................................................
 # A
 
+abc13.com
+abc30.com
 abc7.com
 abc7chicago.com
 abc7news.com
 abc7ny.com
-abc13.com
-abc30.com
 abcnews.com
 abcnews.go.com
+accessonline.com
+accessonline.com
+aceshowbiz.com
+aceshowbiz.com
+affairpost.com
+affairpost.com
 al.com
 aljazeera.com
 aljazeera.net
+allure.com
+allure.com
+allwomenstalk.com
 america-times.com
 aol.co.uk
 aol.com
@@ -301,6 +312,10 @@ azernews.az
 
 ...
 aloonline.me
+alo.rs
+aska.rs
+atastars.rs
+atraktivnoonline.com
 
 # .................................................................................................................
 # B
@@ -322,47 +337,83 @@ brusselstimes.com
 businessmirror.com.ph
 business-standard.com
 businessinsider.com
+bollynewz.com
+bollywoodhappening.com
+bollywoodhungama.com
+bollywoodlife.com
+bossip.com
+buzzcanadalive.com
+buzzfeed.com
+buzzfeednews.com
+buzzpatrol.com
+buzzvee.com
 
 ...
 blic.rs
+beep.rs
+belami.rs
+blogosfera.rs
+burek.com
 
 # .................................................................................................................
 # C
 
-catholiccourier.com
 canadianaffairs.news
+catholiccourier.com
 cbc.ca
 cbs17.com
 cbsnews.com
+celebmafia.com
 censor.net
 channelnewsasia.com
+cheatsheet.com
 chicagotribune.com
 chinadaily.com.cn
 chronicleonline.com
+closeronline.co.uk
+closerweekly.com
 cnbc.com
 cnn.com
 cnnindonesia.com
+cocoperez.com
 coloradopolitics.com
+contactvip.com
+cosmopolitan.com
+courthousenews.com
+cracked.com
+crazyrumors.com
 csmonitor.com
 ctnews.ca
 ctvnews.ca
 cyprus-mail.com
 
 ...
+cenzurisano.info
+clip.rs
 crna-hronika.info
+crnopile.com
 
 # .................................................................................................................
 # D
 
 dailybeirut.com
 dailycorinthian.com
+dailymail.co.uk
 dailypost.ng
 dailyrecord.co.uk
 dailysabah.com
 dailysignal.com
+dailystar.co.uk
 dailytelegraph.com.au
+deadline.com
+defamer.com
+defamer.com.au
 delhimagazine.com
 democracynow.org
+dirt.com
+dirtywood.com
+dlisted.com
+dramapanda.com
 dw.com
 
 ...
@@ -374,26 +425,48 @@ dnevno.rs
 # .................................................................................................................
 # E
 
+ebony.com
+efeitopop.com
 egyptdailynews.com
 ekathimerini.com
+elitedaily.com
 elpais.com
+entertainmentdaily.com
+entertainmentgazette.co.uk
+entertainmentnow.com
 entrepreneur.com
-euronews.al
-euronews.com
+eonline.com
+essence.com
+etcanada.com
+etonline.com
 eunews.it
 euobserver.com
-eutoday.net
 eurasiareview.com
+euronews.al
+euronews.com
 europeanwesternbalkans.com
 euroweeklynews.com
+eutoday.net
+ew.com
+express.co.uk
 expressandstar.com
+extratv.com
 
 ...
+ekskluziv.rs
+ekskluziva.ba
+ekspanzija.com
+eksplozija.com
+ekstremno.net
 espreso.co
 espreso.co.rs
 espreso.rs
+estradnevesti.com
+estradni.com
+estradnje.com
 euronews.rs
 express.ba
+expresstabloid.ba
 
 # .................................................................................................................
 # F
@@ -429,9 +502,19 @@ greekcitytimes.com
 greenwichtime.com
 guardian.ng
 gulfnews.com
+gawker.com
+glamour.co.za
+glamour.com
+glamourparis.com
+glamourvanity.com
+goodmorningamerica.com
+goodstarvibes.com
+guyism.com
 
 ...
 glasjuga.rs
+grand.online
+grazia.rs
 
 # .................................................................................................................
 # H
@@ -527,8 +610,8 @@ ndtv.com
 neweasterneurope.eu
 newindianexpress.com
 newrepublic.com
-news.cn
 news-pravda.com
+news.cn
 news.com.au
 news.google.com
 news.sky.com
@@ -545,6 +628,8 @@ newstatesman.com
 newsweek.com
 newsx.com
 newyorker.com
+nickiswift.com
+nicolebitchy.com
 nine.com.au
 npr.org
 ntd.com
@@ -557,13 +642,18 @@ nzherald.co.nz
 n1info.ba
 n1info.hr
 n1info.rs
+najzena.rs
 naslovi.net
 naslovinet.rs
 navidiku.rs
 nedeljnik.rs
+nedeljnikafera.net
+nemazabranjenih.rs
+neodoljiva.com
 nezavisne.com
-niskevesti.rs
 nin.rs
+niskevesti.rs
+noizz.rs
 nova.rs
 novinarnica.net
 novine.info
@@ -573,14 +663,26 @@ novosti.rs
 # O
 
 observer.com
+ok.co.uk
+oneindia.com
+oprahdaily.com
 oregonlive.com
 outlookindia.com
+
+...
+opusteno.rs
 
 # .................................................................................................................
 # P
 
+pagesix.com
 palestinechronicle.com
+parade.com
+parismatch.com
 pbs.org
+people.com
+perezhilton.com
+personaglia.com
 philstar.com
 pitchbook.com
 playmakerstats.com
@@ -591,25 +693,45 @@ pressgazette.co.uk
 prishtinainsight.com
 prnewswire.com
 prospectmagazine.co.uk
+pulse.com.gh
+purepeople.com
+purseblog.com
 
 ...
+paparazzo.ba
+paparazzo.rs
+pink-rs.com
+pink.rs
+pinkradio.rs
+pipl.com
+piplmetar.rs
+pobjeda.me
+poznati.info
 pravda.rs
 press.co.me
 press.rs
-pobjeda.me
+pudlica.com
+pulsonline.rs
 
 # .................................................................................................................
 # R
 
+radaronline.com
 rawstory.com
 rbth.com
+realityblurb.com
+realitytea.com
 republicworld.com
 reuters.com
 rferl.org
 rfi.fr
+rihannadaily.com
+rsvplive.ie
 
 ...
+radaronline.com
 radiosrbija.org
+redportal.rs
 republika.rs
 rts.rs
 rtv.rs
@@ -659,41 +781,70 @@ tbsnews.net
 telegrafi.com
 telegraph.co.uk
 telegraphindia.com
+the-express.com
 the-independent.com
+the-sun.com
 theamericanconservative.com
-theaustralian.com.au
 theasiatoday.org
 theatlantic.com
+theaustralian.com.au
+theblast.com
+thecelebpost.com
 theconversation.com
+thecut.com
 thedailybeast.com
+thedailygoss.com
 thedailyreview.com
+thedefensepost.com
 thediplomaticinsight.com
 thefederal.com
+thefrisky.com
 theglobeandmail.com
 theguardian.com
 thehill.com
 thehindu.com
+thehollywoodgossip.com
+theinsider.com
 theinsightinternational.com
 thelist.com
+thelondonpaper.com
+theluxuryspot.com
+themirror.com
 themoscowtimes.com
 thenation.com
 thenationalherald.com
 thenationalnews.com
 thenewdaily.com.au
+theshaderoom.com
+thestar.co.uk
 thestatesman.com
+thesun.co.uk
+thesun.ie
+thesundaily.my
 thetimes.com
 theverge.com
 theweek.in
 thewrap.com
+thezoereport.com
 timesnownews.com
 timesofisrael.com
+tmz.com
+today.com
+toofab.com
+torontosun.com
 trtworld.com
 truthout.org
 turkiyetoday.com
 
 ...
 tanjug.rs
+teenstar.rs
 telegraf.rs
+toxictv.rs
+tracara.com
+tracarenje.com
+tracevi.com
+trendy.rs
 
 # .................................................................................................................
 # U
@@ -703,7 +854,11 @@ ukrinform.net
 united24media.com
 upi.com
 usatoday.com
+uscelebstimes.com
 usnews.com
+
+...
+udarno.co
 
 # .................................................................................................................
 # V
@@ -713,6 +868,8 @@ variety.com
 vice.com
 vicemedia.com
 vicenews.com
+viciousrumors.com
+vipflux.com
 voanews.com
 vox.com
 voxeurop.eu
@@ -721,6 +878,7 @@ vulture.com
 ...
 vecernji.hr
 vijesti.me
+vipscena.com
 vojvodinauzivo.rs
 vreme.com
 
@@ -730,118 +888,59 @@ vreme.com
 washingtonexaminer.com
 washingtonpost.com
 welt.de
+whosdatedwho.com
+whowhatwear.com
 wionews.com
 wired.com
+wonderwall.com
+woofactor.com
+worldhotnews.net
 worldpoliticsreview.com
 wtop.com
 wvnews.com
 
+...
+wanted.rs
+
+# .................................................................................................................
+# X
+
+x17online.com
+
 # .................................................................................................................
 # Z
 
+zalebs.com
 zeit.de
+zoomtventertainment.com
 
 ...
+zabavne-strane.com
+zadruga-uzivo.com
+zadrugavesti.com
 zvornikdanas.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # 5. TABLOIDS
 # .................................................................................................................
-# A
-
-accessonline.com
-aceshowbiz.com
-affairpost.com
-allaboutthetea.com
-allure.com
-allwomenstalk.com
-
-...
-alo.rs
-ana.rs
-aska.rs
-atastars.rs
-atraktivnoonline.com
-
-# .................................................................................................................
-# B
-
-bollynewz.com
-bollywoodhappening.com
-bollywoodhungama.com
-bollywoodlife.com
-bossip.com
-buzzcanadalive.com
-buzzfeed.com
-buzzfeednews.com
-buzzpatrol.com
-buzzvee.com
-
-...
-beep.rs
-belami.rs
-blogosfera.rs
-burek.com
-
-# .................................................................................................................
-# C
-
-celebmafia.com
-cheatsheet.com
-closeronline.co.uk
-closerweekly.com
-cocoperez.com
-contactvip.com
-cosmopolitan.com
-courthousenews.com
-cracked.com
-crazyrumors.com
-
-...
-cenzurisano.info
-clip.rs
-crnopile.com
-
-# .................................................................................................................
-# D
-
-dailymail.co.uk
-dailystar.co.uk
-deadline.com
-defamer.com.au
-defamer.com
-dirt.com
-dirtywood.com
-dlisted.com
-dramapanda.com
-
-# .................................................................................................................
-# E
-
-ebony.com
-efeitopop.com
-elitedaily.com
-entertainmentdaily.com
-entertainmentgazette.co.uk
-entertainmentnow.com
-eonline.com
-essence.com
-etcanada.com
-etonline.com
-ew.com
-express.co.uk
-extratv.com
-
-...
-ekskluziv.rs
-ekskluziva.ba
-ekspanzija.com
-eksplozija.com
-ekstremno.net
-estradnevesti.com
-estradni.com
-estradnje.com
-expresstabloid.ba
 
 # .................................................................................................................
 # F
@@ -852,23 +951,6 @@ flaunt.com
 
 ...
 fenserka.com
-
-# .................................................................................................................
-# G
-
-gawker.com
-glamour.co.za
-glamour.com
-glamourparis.com
-glamourvanity.com
-goodmorningamerica.com
-goodstarvibes.com
-gq.com
-guyism.com
-
-...
-grand.online
-grazia.rs
 
 # .................................................................................................................
 # H
@@ -961,67 +1043,9 @@ marieclaire.rs
 mondo.me
 mondo.rs
 mudrolije.org
-
-# .................................................................................................................
-# N
-
-nickiswift.com
-nicolebitchy.com
-
-...
-najzena.rs
-nedeljnikafera.net
-nemazabranjenih.rs
-neodoljiva.com
-noizz.rs
-
-# .................................................................................................................
-# O
-
-ok.co.uk
-oneindia.com
-oprahdaily.com
-
-...
-opusteno.rs
-
 # .................................................................................................................
 # P
 
-pagesix.com
-parade.com
-parismatch.com
-people.com
-perezhilton.com
-personaglia.com
-pulse.com.gh
-purepeople.com
-purseblog.com
-
-...
-paparazzo.ba
-paparazzo.rs
-pink-rs.com
-pink.rs
-pinkradio.rs
-pipl.com
-piplmetar.rs
-poznati.info
-pudlica.com
-pulsonline.rs
-
-# .................................................................................................................
-# R
-
-radaronline.com
-realityblurb.com
-realitytea.com
-rihannadaily.com
-rsvplive.ie
-
-...
-redportal.rs
-radaronline.com
 
 # .................................................................................................................
 # S
@@ -1052,83 +1076,3 @@ svemirac.com
 sveopoznatima.com
 svet-scandal.rs
 svetskiradio.com
-
-# .................................................................................................................
-# T
-
-the-express.com
-the-sun.com
-theblast.com
-thecelebpost.com
-thecut.com
-thedailygoss.com
-thedefensepost.com
-thefrisky.com
-thehollywoodgossip.com
-theinsider.com
-thelondonpaper.com
-theluxuryspot.com
-themirror.com
-thepoptales.com
-theshaderoom.com
-thestar.co.uk
-thesun.co.uk
-thesun.ie
-thesundaily.my
-thezoereport.com
-tmz.com
-today.com
-toofab.com
-
-...
-teenstar.rs
-toxictv.rs
-tracara.com
-tracarenje.com
-tracevi.com
-trendy.rs
-
-# .................................................................................................................
-# U
-
-uscelebstimes.com
-
-...
-udarno.co
-
-# .................................................................................................................
-# V
-
-viciousrumors.com
-vipflux.com
-
-...
-vipscena.com
-
-# .................................................................................................................
-# W
-
-whosdatedwho.com
-whowhatwear.com
-wonderwall.com
-woofactor.com
-worldhotnews.net
-
-...
-wanted.rs
-
-# .................................................................................................................
-# X
-
-x17online.com
-
-# .................................................................................................................
-# Z
-
-zalebs.com
-zoomtventertainment.com
-
-...
-zabavne-strane.com
-zadruga-uzivo.com
-zadrugavesti.com
