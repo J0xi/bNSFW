@@ -9,13 +9,6 @@
 accessonline.com
 aceshowbiz.com
 
-...
-aloonline.me
-alo.rs
-aska.rs
-atastars.rs
-atraktivnoonline.com
-
 # .................................................................................................................
 # B
 
@@ -163,173 +156,32 @@ goodstarvibes.com
 guyism.com
 
 ...
-glasjuga.rs
 grand.online
-grazia.rs
-
-# .................................................................................................................
-# H
-
-hindustantimes.com
-huffingtonpost.co.uk
-
-...
-haberler.com
-hercegovina.info
 
 # .................................................................................................................
 # I
 
-ibtimes.co.uk
-ibtimes.com
-ibtimes.sg
-independent.co.uk
-indianexpress.com
-indiatimes.com
-indiatvnews.com
-indiewire.com
-indonesianpost.com
-inews.co.uk
-inquirer.com
-irishexaminer.com
-irishstar.com
-irishtimes.com
-
-...
-insajder.net
-istinomer.rs
-index.hr
-
-# .................................................................................................................
-# J
-
-japantimes.co.jp
-jpost.com
-
-...
-jutarnji.hr
-
-# .................................................................................................................
-# K
-
-khaleejtimes.com
-ktla.com
-kurdistan24.net
-kyivindependent.com
-kyivpost.com
-
-...
-kossev.info
-kosovo-online.com
-
-# .................................................................................................................
-# L
-
-latimes.com
-latintimes.com
-lemonde.fr
-livemint.com
-londonlovesbusiness.com
-
-# .................................................................................................................
-# M
-
-manchestereveningnews.co.uk
-manilatimes.net
-marketrealist.com
-marketwatch.com
-messenger-inquirer.com
-minuto30.com
-moderndiplomacy.eu
-motherjones.com
-msn.com
-mundoamerica.com
-mynewsla.com
+informer.rs
 
 # .................................................................................................................
 # N
 
-nationalinterest.org
-nationalpost.com
-nationaltoday.com
-nbcchicago.com
-nbclosangeles.com
-nbcnews.com
-nbcnewyork.com
-nbcwashington.com
-ndtv.com
-neweasterneurope.eu
-newindianexpress.com
-newrepublic.com
-news-pravda.com
-news.cn
-news.com.au
-news.google.com
-news.sky.com
-news24online.com
-news4jax.com
-newsday.com
-newser.com
-newsmax.com
-newsmaxbalkans.com
-newsnow.co.uk
-newsnow.com
-newspicks.com
-newstatesman.com
-newsweek.com
-newsx.com
-newyorker.com
 nickiswift.com
 nicolebitchy.com
-nine.com.au
-npr.org
-ntd.com
-nydailynews.com
-nypost.com
-nytimes.com
-nzherald.co.nz
 
 ...
-n1info.ba
-n1info.hr
-n1info.rs
-najzena.rs
-naslovi.net
-naslovinet.rs
-navidiku.rs
-nedeljnik.rs
 nedeljnikafera.net
 nemazabranjenih.rs
-neodoljiva.com
-nezavisne.com
-nin.rs
-niskevesti.rs
-noizz.rs
-nova.rs
-novinarnica.net
-novine.info
-novosti.rs
 
 # .................................................................................................................
 # O
 
-observer.com
-ok.co.uk
-oneindia.com
 oprahdaily.com
-oregonlive.com
-outlookindia.com
-
-...
-opusteno.rs
 
 # .................................................................................................................
 # P
 
 pagesix.com
-palestinechronicle.com
-parade.com
-parismatch.com
 pbs.org
 people.com
 perezhilton.com
@@ -389,42 +241,6 @@ rtv.rs
 rtvpancevo.rs
 
 # .................................................................................................................
-# S
-
-salon.com
-sarawaktribune.com
-scmp.com
-seenews.com
-sfgate.com
-sia.az
-smh.com.au
-sofiaglobe.com
-sott.net
-spectrumlocalnews.com
-spiegel.de
-sputnikglobe.com
-sputnikmediabank.com
-sputniknews.africa
-sputniknews.in
-standard.co.uk
-straitstimes.com
-
-...
-sd.rs
-serbiamonthly.com
-serbiantimes.info
-slobodnadalmacija.hr
-slobodnaevropa.org
-sputnik.rs
-sputnikportal.rs
-srbijadanas.net
-srpskainfo.com
-srpskanews.com
-srpske.rs
-standard.co.me
-story.hr
-
-# .................................................................................................................
 # T
 
 tass.com
@@ -450,9 +266,6 @@ thedefensepost.com
 thediplomaticinsight.com
 thefederal.com
 thefrisky.com
-theglobeandmail.com
-theguardian.com
-thehill.com
 thehindu.com
 thehollywoodgossip.com
 theinsider.com
@@ -503,17 +316,8 @@ uscelebstimes.com
 # .................................................................................................................
 # V
 
-vanguardngr.com
-variety.com
-vice.com
-vicemedia.com
-vicenews.com
 viciousrumors.com
 vipflux.com
-voanews.com
-vox.com
-voxeurop.eu
-vulture.com
 
 ...
 vipscena.com
@@ -596,7 +400,6 @@ intouchweekly.com
 irishmirror.ie
 
 ...
-idjtv.com
 infolo.rs
 informer.rs
 
@@ -629,7 +432,6 @@ mrpaparazzi.com
 
 ...
 magazin-tabloid.com
-marieclaire.rs
 mudrolije.org
 
 # .................................................................................................................
@@ -637,11 +439,7 @@ mudrolije.org
 
 scandalplanet.com
 scandalspy.com
-screenrant.com
 sheknows.com
-showbizjunkies.com
-showcelnews.com
-skyrock.com
 slaylebrity.com
 socialitelife.com
 soompi.com
