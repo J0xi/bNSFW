@@ -7,11 +7,12 @@
 # Keywords
 
 # C
+/cannabis/
 /cocaine/
 
 # D
-/drog[aeu]?/
-/drug[sz]?/
+/drog[aeu]/
+/drug[sz]/
 
 # E
 /ecstasy/
@@ -20,6 +21,7 @@
 /ganja/
 
 # H
+/hashish/
 /heroin/
 /hookah/
 
@@ -30,7 +32,7 @@
 /marijuana/
 
 # N
-/narcotic[sz]?/
+/narcotic[sz]/
 
 # S
 /shisha/
