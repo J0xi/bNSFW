@@ -17,18 +17,9 @@ bollywoodhappening.com
 bollywoodhungama.com
 bollywoodlife.com
 bossip.com
-buzzcanadalive.com
-buzzfeed.com
-buzzfeednews.com
-buzzpatrol.com
-buzzvee.com
 
 ...
 blic.rs
-beep.rs
-belami.rs
-blogosfera.rs
-burek.com
 
 # .................................................................................................................
 # C
@@ -40,60 +31,26 @@ crazyrumors.com
 # .................................................................................................................
 # D
 
-dailybeirut.com
-dailycorinthian.com
 dailymail.co.uk
-dailypost.ng
-dailyrecord.co.uk
-dailysabah.com
-dailysignal.com
-dailystar.co.uk
-dailytelegraph.com.au
-deadline.com
 defamer.com
 defamer.com.au
-delhimagazine.com
-democracynow.org
 dirt.com
 dirtywood.com
 dlisted.com
 dramapanda.com
-dw.com
-
-...
-danas.rs
-direktno.rs
-diplomacyandcommerce.rs
-dnevno.rs
 
 # .................................................................................................................
 # E
 
 ebony.com
-efeitopop.com
-egyptdailynews.com
-ekathimerini.com
-elitedaily.com
-elpais.com
 entertainmentdaily.com
 entertainmentgazette.co.uk
 entertainmentnow.com
-entrepreneur.com
 eonline.com
 essence.com
 etcanada.com
 etonline.com
-eunews.it
-euobserver.com
-eurasiareview.com
-euronews.al
-euronews.com
-europeanwesternbalkans.com
-euroweeklynews.com
-eutoday.net
 ew.com
-express.co.uk
-expressandstar.com
 extratv.com
 
 ...
@@ -108,60 +65,66 @@ espreso.rs
 estradnevesti.com
 estradni.com
 estradnje.com
-euronews.rs
-express.ba
 expresstabloid.ba
-
-# .................................................................................................................
-# F
-
-france24.com
-freemalaysiatoday.com
-fastcompany.com
-firstpost.com
-forbes.com
-foreignpolicy.com
-fortune.com
-foxbusiness.com
-foxnews.com
-ft.com
-
-...
-fokus.ba
 
 # .................................................................................................................
 # G
 
-gazettengr.com
-gazetteherald.co.uk
-geopoliticalmonitor.com
-geopolitika.ru
-globalbankingandfinance.com
-globalcomment.com
-globalinfo.az
-globalmediaplanet.info
-globalnews.ca
-globaltimes.cn
-greekcitytimes.com
-greenwichtime.com
-guardian.ng
-gulfnews.com
 gawker.com
 glamour.co.za
 glamour.com
 glamourparis.com
 glamourvanity.com
-goodmorningamerica.com
 goodstarvibes.com
-guyism.com
 
 ...
 grand.online
 
 # .................................................................................................................
+# H
+
+hawtcelebs.com
+heatworld.com
+hola.com
+hollywire.com
+hollywood.com
+hollywoodlife.com
+hollywoodreporter.com
+hollywoodunlocked.com
+hotlifestylenews.com
+
+...
+hypebih.ba
+hypetv.rs
+
+# .................................................................................................................
 # I
 
 informer.rs
+
+# .................................................................................................................
+# J
+
+janetcharltonshollywood.com
+jaynestars.com
+justjared.com
+justjaredjr.com
+
+# .................................................................................................................
+# L
+
+lacelebs.co
+laineygossip.com
+lawebdelasfamosas.com
+
+# .................................................................................................................
+# M
+
+misdivas.com
+mrpaparazzi.com
+
+...
+magazin-tabloid.com
 
 # .................................................................................................................
 # N
@@ -182,23 +145,11 @@ oprahdaily.com
 # P
 
 pagesix.com
-pbs.org
 people.com
 perezhilton.com
 personaglia.com
-philstar.com
-pitchbook.com
-playmakerstats.com
-politico.com
-politico.eu
-pravdareport.com
-pressgazette.co.uk
-prishtinainsight.com
-prnewswire.com
-prospectmagazine.co.uk
 pulse.com.gh
 purepeople.com
-purseblog.com
 
 ...
 paparazzo.ba
@@ -208,12 +159,7 @@ pink.rs
 pinkradio.rs
 pipl.com
 piplmetar.rs
-pobjeda.me
 poznati.info
-pravda.rs
-press.co.me
-press.rs
-pudlica.com
 pulsonline.rs
 
 # .................................................................................................................
@@ -233,72 +179,41 @@ rsvplive.ie
 
 ...
 radaronline.com
-radiosrbija.org
 redportal.rs
-republika.rs
-rts.rs
-rtv.rs
-rtvpancevo.rs
+
+# .................................................................................................................
+# S
+
+scandalplanet.com
+scandalspy.com
+sheknows.com
+slaylebrity.com
+socialitelife.com
+spreadit.org
+starcasm.net
+starstyle.com
+stylecaster.com
+
+...
+samoprovereno.com
+skandal.in.rs
+skandalozno.net
+smuti.info
+sveopoznatima.com
+svet-scandal.rs
 
 # .................................................................................................................
 # T
 
-tass.com
-tbsnews.net
-telegrafi.com
-telegraph.co.uk
-telegraphindia.com
-the-express.com
-the-independent.com
-the-sun.com
-theamericanconservative.com
-theasiatoday.org
-theatlantic.com
-theaustralian.com.au
-theblast.com
 thecelebpost.com
-theconversation.com
-thecut.com
-thedailybeast.com
-thedailygoss.com
-thedailyreview.com
-thedefensepost.com
-thediplomaticinsight.com
-thefederal.com
-thefrisky.com
-thehindu.com
 thehollywoodgossip.com
 theinsider.com
-theinsightinternational.com
 thelist.com
 thelondonpaper.com
 theluxuryspot.com
-themirror.com
-themoscowtimes.com
-thenation.com
-thenationalherald.com
-thenationalnews.com
-thenewdaily.com.au
 theshaderoom.com
-thestar.co.uk
-thestatesman.com
-thesun.co.uk
-thesun.ie
-thesundaily.my
-thetimes.com
-theverge.com
-theweek.in
-thewrap.com
-thezoereport.com
-timesnownews.com
-timesofisrael.com
 tmz.com
-today.com
 toofab.com
-torontosun.com
-trtworld.com
-truthout.org
-turkiyetoday.com
 
 ...
 teenstar.rs
@@ -335,125 +250,11 @@ worldhotnews.net
 wanted.rs
 
 # .................................................................................................................
-# X
-
-x17online.com
-
-# .................................................................................................................
 # Z
 
 zalebs.com
-zeit.de
 zoomtventertainment.com
 
 ...
-zabavne-strane.com
 zadruga-uzivo.com
 zadrugavesti.com
-zvornikdanas.com
-
-
-
-
-
-
-
-# ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
-# 5. TABLOIDS
-# .................................................................................................................
-# F
-
-fanforum.com
-fanpop.com
-flaunt.com
-
-...
-fenserka.com
-
-# .................................................................................................................
-# H
-
-harpersbazaar.com
-hawtcelebs.com
-heatworld.com
-hola.com
-hollywire.com
-hollywood.com
-hollywoodlife.com
-hollywoodreporter.com
-hollywoodunlocked.com
-hotlifestylenews.com
-
-...
-harpersbazaar.rs
-hypetv.rs
-
-# .................................................................................................................
-# I
-
-inquirer.net
-inquisitr.com
-instyle.co.uk
-instyle.com
-internewscast.com
-intouchweekly.com
-irishmirror.ie
-
-...
-infolo.rs
-informer.rs
-
-# .................................................................................................................
-# J
-
-janetcharltonshollywood.com
-jaynestars.com
-justjared.com
-justjaredjr.com
-
-# .................................................................................................................
-# L
-
-lacelebs.co
-laineygossip.com
-lawebdelasfamosas.com
-lipstickalley.com
-
-...
-lepotica.rs
-lovesensa.rs
-ludujemo.info
-
-# .................................................................................................................
-# M
-
-misdivas.com
-mrpaparazzi.com
-
-...
-magazin-tabloid.com
-mudrolije.org
-
-# .................................................................................................................
-# S
-
-scandalplanet.com
-scandalspy.com
-sheknows.com
-slaylebrity.com
-socialitelife.com
-soompi.com
-spike.com
-spreadit.org
-starcasm.net
-starstyle.com
-stylecaster.com
-
-...
-samoprovereno.com
-skandal.in.rs
-skandalozno.net
-smuti.info
-sveopoznatima.com
-svet-scandal.rs
-svetskiradio.com
