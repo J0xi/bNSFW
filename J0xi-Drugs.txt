@@ -9,6 +9,10 @@
 # C
 /cocaine/
 
+# D
+/drog[aeu]?/
+/drug[sz]?/
+
 # E
 /ecstasy/
 
@@ -24,6 +28,9 @@
 
 # M
 /marijuana/
+
+# N
+/narcotic[sz]?/
 
 # S
 /shisha/
