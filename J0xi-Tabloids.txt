@@ -41,29 +41,8 @@ burek.com
 # C
 
 celebmafia.com
-censor.net
-channelnewsasia.com
-cheatsheet.com
-chicagotribune.com
-chinadaily.com.cn
-chronicleonline.com
-closeronline.co.uk
-closerweekly.com
-cnbc.com
-cnn.com
-cnnindonesia.com
 cocoperez.com
 crazyrumors.com
-csmonitor.com
-ctnews.ca
-ctvnews.ca
-cyprus-mail.com
-
-...
-cenzurisano.info
-clip.rs
-crna-hronika.info
-crnopile.com
 
 # .................................................................................................................
 # D
@@ -593,18 +572,13 @@ fenserka.com
 harpersbazaar.com
 hawtcelebs.com
 heatworld.com
-heraldsun.com.au
-hispavista.com
 hola.com
 hollywire.com
 hollywood.com
 hollywoodlife.com
 hollywoodreporter.com
 hollywoodunlocked.com
-holymoly.co.uk
 hotlifestylenews.com
-huffingtonpost.es
-huffpost.com
 
 ...
 harpersbazaar.rs
