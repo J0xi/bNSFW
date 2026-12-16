@@ -156,6 +156,9 @@ elle.com.au
 elle.de
 esquire.com
 
+...
+elle.rs
+
 # .................................................................................................................
 # F
 
@@ -396,7 +399,11 @@ euroweeklynews.com
 expressandstar.com
 
 ...
+espreso.co
+espreso.co.rs
+espreso.rs
 euronews.rs
+express.ba
 
 # .................................................................................................................
 # F
@@ -822,7 +829,6 @@ dramapanda.com
 # E
 
 ebony.com
-ecorazzi.com
 efeitopop.com
 elitedaily.com
 entertainmentdaily.com
@@ -842,10 +848,6 @@ ekskluziva.ba
 ekspanzija.com
 eksplozija.com
 ekstremno.net
-elle.rs
-espreso.co
-espreso.co.rs
-espreso.rs
 estradnevesti.com
 estradni.com
 estradnje.com
@@ -966,7 +968,6 @@ mrpaparazzi.com
 ...
 magazin-tabloid.com
 marieclaire.rs
-minutzamene.com
 mondo.me
 mondo.rs
 mudrolije.org
@@ -1074,7 +1075,6 @@ thecelebpost.com
 thecut.com
 thedailygoss.com
 thedefensepost.com
-thederrtytruth.com
 thefrisky.com
 thehollywoodgossip.com
 theinsider.com
@@ -1123,7 +1123,6 @@ vipscena.com
 # .................................................................................................................
 # W
 
-wealthypeeps.com
 whosdatedwho.com
 whowhatwear.com
 wonderwall.com
@@ -1148,4 +1147,3 @@ zoomtventertainment.com
 zabavne-strane.com
 zadruga-uzivo.com
 zadrugavesti.com
-zbrka.com
