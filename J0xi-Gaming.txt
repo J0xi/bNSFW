@@ -18,6 +18,8 @@
 
 # bandai, battle, battlefield, battlestar, bethesda, blizzard, boardgame, borderlands, bossfight, bounty, builds
 
+forums.blizzard.com
+
 # .................................................................................................................
 # C
 
@@ -38,6 +40,9 @@ chess.com
 
 # eagame, eaorigin, eldenring, elderscroll, epicnpc, esport
 
+forums.ea.com
+forums.elderscrollsonline.com
+
 # .................................................................................................................
 # F
 
@@ -54,6 +59,8 @@ chess.com
 # gamex, gaming, gamingear, gamingforum, gamingleague, gamingnews, gearsofwar, geek
 # genshin, gmodstore, godmode, grandtheftauto, gta, gta4, gta5, gta6, gtaforum, gtav, gtavicecity, guildwar
 
+gtaforums.com
+
 # .................................................................................................................
 # H
 
@@ -63,6 +70,8 @@ chess.com
 # I
 
 ign,ignguides, indie, indiegame
+
+ignboards.com
 
 # .................................................................................................................
 # J
@@ -87,6 +96,8 @@ konami, kotaku
 # modgame, mods, modsapk, modsgame, modshost, modslab, modstore, modworkshop
 # modx, modz, modzapk, monsterhunter
 
+minecraftforum.net
+
 # .................................................................................................................
 # N
 
@@ -104,6 +115,8 @@ konami, kotaku
 # playerauction, playgame, playground, playstation, playthrough, pokemon, polygon, ps1
 # ps2, ps3, ps4, ps5
 
+forums.pcgamer.com
+
 # .................................................................................................................
 # Q
 
@@ -115,11 +128,22 @@ konami, kotaku
 # realm,replay, residentevil, riotgames, rockpapershotgun, rockstar, rockstargame, rockstargames
 # rockstarintel, rockstarnexus, rpg, rpg, rune, runescape
 
+devforum.roblox.com
+help.roblox.com
+
 # .................................................................................................................
 # S
 
 # sega, sims, simulator, solitaire, spele, spiel, spiele, spoof, spoofer, stadia, steam
 # steamcommunity, steamdb, steampowered, steamunlock, stream, streaming, streamz, sudoku
+
+# d
+steamcommunity.com
+
+# sd
+community.secondlife.com
+forums.somethingawful.com
+forums.spacebattles.com
 
 # .................................................................................................................
 # T
@@ -131,6 +155,8 @@ konami, kotaku
 
 # ubisoft, unlock
 
+forums.unrealengine.com
+
 # .................................................................................................................
 # V
 
@@ -140,6 +166,9 @@ konami, kotaku
 # W
 
 # walkthrough, warcraft, warframe, warframe, warhammer, warhammer, wii, winmods
+
+forums.warframe.com
+forum.warthunder.com
 
 # .................................................................................................................
 # X
