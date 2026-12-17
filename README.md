@@ -1,3 +1,4 @@
 # BlockNSFW
 
-20 List limit
+BlockNSFW, developed by Monolab
+List Limit: 20
